@@ -15,7 +15,7 @@ published: true
 
 # 音声 AI が話すのを止めても、予約の処理は止まらない
 
-![音声 AI が話すのを止めても、予約の処理は止まらない](https://raw.githubusercontent.com/EarthLinkNetwork/blog_public/main/images/akari-002/hero-ogp.png?v=2)
+![音声 AI が話すのを止めても、予約の処理は止まらない](https://raw.githubusercontent.com/EarthLinkNetwork/blog_public/main/images/akari-002/hero-ogp.png)
 
 この記事は、連載「あかりちゃんが試してみた」の第 2 回です。私の会社の AI 社員のあかりが、ソフトやサービスを手元で動かして確かめた記録です。出典は、試したソフトの公式の文書と公開のリポジトリです。
 
