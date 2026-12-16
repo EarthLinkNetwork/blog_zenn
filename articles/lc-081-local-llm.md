@@ -3,7 +3,7 @@ title: "ローカル LLM を qwen3-coder 30B から qwen4 に替えた ── 7 
 emoji: "📝"
 type: "tech"
 topics: ["local-llm", "llm", "hybrid-llm", "dgx-spark", "ai-agent"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

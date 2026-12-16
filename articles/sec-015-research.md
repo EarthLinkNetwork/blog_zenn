@@ -3,7 +3,7 @@ title: "弱点を直す順番を AI に決めさせる時は、調べていな�
 emoji: "📝"
 type: "tech"
 topics: ["セキュリティ", "脆弱性", "ai", "自衛", "python"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

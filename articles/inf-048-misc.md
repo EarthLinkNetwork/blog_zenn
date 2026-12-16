@@ -3,7 +3,7 @@ title: "社外秘のデータを社内の PC のローカル LLM で処理する
 emoji: "📝"
 type: "tech"
 topics: ["ollama", "llm", "macos", "windows", "セキュリティ"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

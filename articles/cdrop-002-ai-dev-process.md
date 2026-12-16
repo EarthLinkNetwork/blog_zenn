@@ -3,7 +3,7 @@ title: "スクリーンショットとログを、メインの会話に入れず
 emoji: "📝"
 type: "tech"
 topics: ["claudecode", "ai", "コンテキスト管理", "サブエージェント"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

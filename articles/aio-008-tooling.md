@@ -3,7 +3,7 @@ title: "pgvector の近似検索のテストで 3 行中 1 行しか返らない
 emoji: "📝"
 type: "tech"
 topics: ["PostgreSQL", "pgvector", "Testcontainers", "Vector Search", "Testing"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

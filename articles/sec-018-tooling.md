@@ -3,7 +3,7 @@ title: "自分のコードを毎日チェックして、新しく見つかった
 emoji: "📝"
 type: "tech"
 topics: ["security", "oss", "secpatrol", "static-analysis", "supply-chain"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

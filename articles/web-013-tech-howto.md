@@ -3,7 +3,7 @@ title: "Next.js と 1 つの Amplify アプリで、複数のドメインのサ�
 emoji: "📝"
 type: "tech"
 topics: ["nextjs", "マルチテナント", "aws", "amplify", "設計"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

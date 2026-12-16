@@ -3,7 +3,7 @@ title: "スキルの無駄な呼び出しで増えるコストを抑える ─�
 emoji: "📝"
 type: "tech"
 topics: ["claudecode", "ai", "prompt", "llm"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->

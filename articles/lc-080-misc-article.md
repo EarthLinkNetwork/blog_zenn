@@ -3,7 +3,7 @@ title: "必要なファイルだけ取り出しコストを削減する ── 3
 emoji: "📝"
 type: "tech"
 topics: ["ai", "aiエージェント", "git", "開発基盤"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
