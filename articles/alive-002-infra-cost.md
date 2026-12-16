@@ -187,3 +187,4 @@ template の差分が正しくても、task が外へ出られなければ監視
 ## 筆者について
 
 上原正吉（EarthLink Network Co., Ltd. 代表）
+
