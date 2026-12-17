@@ -3,7 +3,7 @@ title: "良かれと入れた監視が、正常なAIサーバーを落とした"
 emoji: "📝"
 type: "tech"
 topics: ["llm", "ollama", "caddy", "監視", "個人開発"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
