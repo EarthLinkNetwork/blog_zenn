@@ -3,7 +3,7 @@ title: "AWS CDK が自動で作った NAT Gateway を外し、月 64 ドルの N
 emoji: "📝"
 type: "tech"
 topics: ["AWS CDK", "Amazon ECS", "AWS Fargate", "NAT Gateway", "FinOps"]
-published: false
+published: true
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
