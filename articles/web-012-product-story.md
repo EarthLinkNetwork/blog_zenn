@@ -3,7 +3,7 @@ title: "10のサイトを1つの管理画面で運用する — マルチテナ�
 emoji: "📝"
 type: "tech"
 topics: ["cms", "aws", "amplify", "saas", "個人開発"]
-published: false
+published: true
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
