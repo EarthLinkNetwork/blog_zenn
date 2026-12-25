@@ -3,7 +3,7 @@ title: "Tessviaとは何か — 1つのシナリオから、4つの成果物を�
 emoji: "📝"
 type: "tech"
 topics: ["playwright", "e2eテスト", "テスト自動化", "ai", "chrome拡張"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
