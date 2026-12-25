@@ -3,7 +3,7 @@ title: "通知を、製品ごとに作らない — メール・Slack・LINE・W
 emoji: "📝"
 type: "tech"
 topics: ["typescript", "aws", "api", "slack", "notification"]
-published: false
+published: true
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
