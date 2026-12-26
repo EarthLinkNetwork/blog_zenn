@@ -3,7 +3,7 @@ title: "SEOの改善を、提案から効果の検証まで1つの流れで回�
 emoji: "📝"
 type: "tech"
 topics: ["seo", "ai", "saas", "rag", "個人開発"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
