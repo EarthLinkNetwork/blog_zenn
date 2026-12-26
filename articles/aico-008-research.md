@@ -3,7 +3,7 @@ title: "AI 社員に請求書の金額を表に写させる時は、写せなか
 emoji: "📝"
 type: "tech"
 topics: ["ai", "aiエージェント", "業務自動化", "経理", "python"]
-published: true
+published: false
 ---
 
 <!-- このファイルは gen-publish.mjs が生成した発行用スケルトン。翻訳(海外媒体)は Claude が en.md 経由で行う。 -->
